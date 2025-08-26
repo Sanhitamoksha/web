@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<!-- saved from url=(0033)file:///C:/Users/sanhi/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IceCream Mood Picker</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #ffdde1, #ee9ca7);
+      text-align: center;
+      padding: 40px;
+    }
+    h1 {
+      color: #4b2e83;
+    }
+    select, button {
+      padding: 10px;
+      margin: 10px;
+      border-radius: 8px;
+      border: none;
+      font-size: 16px;
+    }
+    button {
+      background: #4b2e83;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #6b3fa0;
+    }
+    #result {
+      margin-top: 20px;
+      font-size: 20px;
+      font-weight: bold;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <h1>🍦 IceCream Mood Picker 🍦</h1>
+  <p>Select your mood to find the perfect ice cream flavor:</p>
+  
+  <select id="mood">
+    <option value="happy">Happy</option>
+    <option value="stressed">Stressed</option>
+    <option value="romantic">Romantic</option>
+    <option value="bored">Bored</option>
+    <option value="excited">Excited</option>
+  </select>
+
+  <button onclick="pickFlavor()">Find My Flavor</button>
+
+  <div id="result"></div>
+
+  <script>
+    function pickFlavor() {
+      const mood = document.getElementById("mood").value;
+      let flavor = "";
+
+      switch(mood) {
+        case "happy":
+          flavor = "Rainbow Sherbet 🌈 – because life is colorful!";
+          break;
+        case "stressed":
+          flavor = "Dark Chocolate 🍫 – smooth and calming.";
+          break;
+        case "romantic":
+          flavor = "Strawberry Cheesecake 🍓 – sweet and dreamy.";
+          break;
+        case "bored":
+          flavor = "Bubblegum 🍬 – fun and playful!";
+          break;
+        case "excited":
+          flavor = "Mint Choco Chip 🌿 – refreshing and thrilling!";
+          break;
+        default:
+          flavor = "Vanilla Classic 🍨 – always a good choice!";
+      }
+
+      document.getElementById("result").innerText = `Your mood flavor is: ${flavor}`;
+    }
+  </script>
+
+
+</body></html>
