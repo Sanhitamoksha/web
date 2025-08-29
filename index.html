@@ -38,7 +38,7 @@
 </head>
 <body>
   <h1>🍦 IceCream Mood Picker 🍦</h1>
-  <p>Select sailu mood to find the perfect ice cream flavor:</p>
+  <p>Select  your Mood to find the perfect ice cream flavor:</p>
   
   <select id="mood">
     <option value="happy">Happy</option>
@@ -46,6 +46,7 @@
     <option value="romantic">Romantic</option>
     <option value="bored">Bored</option>
     <option value="excited">Excited</option>
+    <option value="depressed">Depressed</option>
   </select>
 
   <button onclick="pickFlavor()">Find My Flavor</button>
@@ -72,6 +73,9 @@
           break;
         case "excited":
           flavor = "Mint Choco Chip 🌿 – refreshing and thrilling!";
+          break;
+          case "depressed":
+          flavor = "Dark chocolate – relief!";
           break;
         default:
           flavor = "Vanilla Classic 🍨 – always a good choice!";
